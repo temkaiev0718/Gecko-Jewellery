@@ -1,0 +1,150 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "liquid_4jMRiY": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "<p class=\"product-sku\">\n  <span class=\"sku-label\">SKU:</span>\n  <span id=\"product-sku\" class=\"sku-value-strong\">\n    {{ product.selected_or_first_available_variant.sku }}\n  </span>\n</p>"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "selector_mode": "block",
+            "color_mode": "swatch",
+            "variant_image_options": "",
+            "size_chart_page": ""
+          }
+        },
+        "inventory_UmUXwP": {
+          "type": "inventory",
+          "settings": {
+            "low_inventory_threshold": 2
+          }
+        },
+        "volume_pricing_rYMbwd": {
+          "type": "volume_pricing",
+          "settings": {}
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "customily_product_personalizer_main_Pwckhj": {
+          "type": "shopify://apps/customily-product-personalizer/blocks/main/38e5281a-51b4-4383-badc-af97d3fb7e7b",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": false,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#628790",
+            "atc_button_text_color": "#ffffff",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_4jMRiY",
+        "variant_picker",
+        "inventory_UmUXwP",
+        "volume_pricing_rYMbwd",
+        "quantity_selector",
+        "customily_product_personalizer_main_Pwckhj",
+        "buy_buttons"
+      ],
+      "custom_css": [
+        ".sku-value-strong {font-weight: 700 !important; font-size: 1.2rem;}"
+      ],
+      "settings": {
+        "show_vendor": true,
+        "show_sku": false,
+        "show_badges": true,
+        "show_taxes_included": false,
+        "show_product_rating": false,
+        "show_sticky_add_to_cart": false,
+        "show_share_buttons": false,
+        "help_page": "",
+        "enable_video_autoplay": true,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "show_thumbnails_on_mobile": true,
+        "desktop_thumbnails_position": "left",
+        "transition_effect": "slide"
+      }
+    },
+    "product-content": {
+      "type": "product-content",
+      "blocks": {
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "complementary_products_9pV7KY": {
+          "type": "complementary_products",
+          "settings": {
+            "title": "Complete The Look"
+          }
+        },
+        "trust_rtH6Db": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "picto-love",
+            "title_1": "Ethically Sourced",
+            "content_1": "<h2>Our Commitment</h2><p>Here at Gecko Jewellery, making sure that our jewellery is ethically and sustainably sourced and produced has always been important to us. Here's more information on how we are continuing to work on practices across the business.</p><h2>Responsible Jewellery Council</h2><p>We are a certified member of the Responsible Jewellery Council. All of the materials used in our jewellery are ethically and responsibly sourced. The RJC is the global membership and standards body for responsible jewellery throughout the entire supply chain – from mine to retail.</p><p>Their ‘Code of Practice’ references key development frameworks, including the Universal Declaration of Human Rights, ILO Principles and UN Global Compact and Sustainable Development Goals (SDGs).</p><h2>Selective Suppliers</h2><p>We only use suppliers who align with our ethical practices and sustainability goals. Part of our sourcing methods are not just about the product, but what the suppliers are doing to sustain the planet – such as gifting Gecko with re-planted trees for the future.</p><p>Our suppliers also regularly update us with their future goals for improvement, which include increased renewable energy usage, staff wellbeing and reduction in virgin metals. All our designs are made to a high quality, ensuring they will last for generations.</p><h2>Sustainable Packaging</h2><p>As well as sourcing ethical jewellery, we are working on sustainable packaging for pouches and boxes. We now provide packaging made from recycled and recyclable materials for almost all our brands.<br/>Our other packaging and POS materials are made to last and not be frequently thrown away, meaning less waste.</p><p>We are also expanding our use of compostable plastic grip bags to store our jewellery, reducing single-use plastic. On top of this, we have switched from bubble wrap to recyclable packing paper and swapped plastic tape for brown paper parcel tape.</p><h2>Recycled Silver</h2><p>Our recycled silver comes from a fully audited Chain of Custody supplier, providing evidence and certificates to prove it has come from recycled sources.</p><p>We are also proud to say that all our jewellery is approved by AnchorCert Protect meaning that our products are protected against all known metal allergens making them safe for your skin, even if you already have skin or metal allergies.<a href=\"/pages/ethics-sustainability\" target=\"_blank\" title=\"Ethical and Sustainable Practices\"><br/><br/></a></p>",
+            "icon_2": "picto-box",
+            "title_2": "Despatch Directly to Your Customers",
+            "content_2": "<h3>How Does It Work?</h3><p>Our direct despatch service has been successfully operating since 2012, making it easier than ever for you to ship orders directly to your customers.<br/>This means no more trips to the Post Office for you and the ability to offer your customers a next day delivery service.</p><h3>Placing a Direct Despatch Order</h3><p>You can place a direct despatch order with Gecko by emailing <a href=\"mailto:sales@geckojewellery.com\">sales@geckojewellery.com</a>, speaking to your local area representative, or ordering via our website.</p><p>When ordering online, add your customer’s items to the basket. A pop up will ask whether to ship to you or directly to your customer. Choose <em>This will be dispatched to my customer</em> and continue shopping. There is no minimum order value for this service.</p><p>Missed the pop up or already selected delivery to your store? You can switch to direct despatch later at checkout.</p><p>If you have multiple direct despatch orders to place, submit a separate order for each delivery address. The basket cannot be split to multiple addresses at checkout.</p><h3>Packing of Goods</h3><p>All jewellery in a direct despatch order is removed from Gecko barcoded bags and placed into individual clear grip bags before being put into the packaging added to the order, or the branded packaging that accompanies the product.</p><p>No Gecko paperwork is enclosed, so your customer will not know it shipped from our warehouse. Invoices for direct despatch orders are posted separately to your invoicing address.</p><p>If you would like us to include your own delivery note or invoice, email it at the time of ordering to <a href=\"mailto:sales@geckojewellery.com\">sales@geckojewellery.com</a>, clearly stating your online order details and Gecko account code so we can match it before packing. For multiple direct despatch orders, send a separate email for each order with the correct documents.</p><h3>Postage and Fees</h3><p>There is a handling charge of £3.00 per direct despatch order. This is included within the postage options at checkout and will not appear as a separate line on your invoice. The handling charge covers the additional packing described above.</p><p>At checkout, add your customer’s address and select a postage option:</p><ul><li><strong>UK 1st Class</strong> (1–2 working days) - not tracked and not insured. Gecko cannot accept responsibility for loss in transit and there is no way to track or prove delivery.</li><li><strong>UK Economy</strong> (3–5 working days) - tracked but not insured. We will provide full tracking information.</li><li><strong>UK Next Working Day</strong> (orders placed before 2 pm) - fully tracked and insured. If delivery fails, contact Customer Service and we will liaise with the courier and send a replacement where required.</li></ul><h3>Direct Despatch Returns</h3><p>All returns from direct despatch orders should be handled by you in line with your own returns policy. Gecko will not contact your customers.</p><p>We will accept returns from account holders only where there is a manufacturing fault, or damage occurred prior to delivery to your customer. Customers must not return items directly to Gecko.</p><p>When returning an item to Gecko, include your Gecko account code, order date and invoice number, plus a note describing the fault and whether you would like a replacement sent to your customer or a credit note. Replacements and credits are at Gecko’s discretion.</p><p>Items that do not meet these requirements may be returned to you and a £5 handling charge may be applied.</p><h3>Get Started Today</h3><p>Ship orders directly to your customers without holding stock and access a full suite of marketing materials for the collections you sell. Download product and model imagery, plus specifications such as weights, measurements and EAN codes to support your website and social channels.</p>",
+            "icon_3": "picto-delivery-truck",
+            "title_3": "Order by 2pm for Next Day Delivery",
+            "content_3": "<h2>Delivery</h2><p>Orders over £300 (excluding VAT), which are delivered in the UK, are not subject to delivery charges. UK orders are generally delivered by Royal Mail Tracked or Special Delivery methods. Orders over a certain value will be delivered via DHL Express.</p><p>£8.95 Next Day Delivery or £3.95 Standard Delivery will be charged for orders delivered in the UK with a value between £20 and £299.99 (excluding VAT).</p><p>For direct despatch orders we offer an additional service of 1st Class Postage, please note that this service is untracked and not insured, so you may not recieve a despatch notification.</p><p>Non-UK orders are subject to delivery charges.</p><p>Gecko reserves the right to alter delivery charges and all deliveries will be invoiced at the prices current at the time of despatch.</p><p>Goods will be delivered by a carrier nominated by Gecko, or by any other method Gecko chooses.</p><p>Orders received before 2pm from UK Account customers and UK customers paying by credit/debit card are generally delivered in the UK within 2 working days.</p><p>Whilst every effort is made to ensure next working day delivery in the UK, this cannot be guaranteed generally and in particular:</p><p>            (i) For all parts of the Scottish Highlands and Islands</p><p>            (ii) In the event that the carrier used by Gecko fails to comply with instructions to deliver next working day</p><p>            (iii) In the event of industrial action by the carrier used by Gecko.</p><p>Orders despatched by 1st Class or Economy Delivery are not insured. Orders despatched by Next Working Day delivery or international services, do include insurance cover.</p>"
+          }
+        },
+        "liquid_LVVrMy": {
+          "type": "liquid",
+          "settings": {
+            "title": "Product Specs",
+            "liquid": "{%- comment -%}\nDynamic Variant Specifications (no heading)\nNamespace assumed: custom\nVariant metafields used:\n  brand, ean, material, gemstone, metal_plating, with_without_chain, length, sku, weight\n  dimension_height / \"dimension - height\" / \"dimension_-_height\"\n  dimension_width  / \"dimension - width\"  / \"dimension_-_width\"\n  dimension_depth  / \"dimension - depth\"  / \"dimension_-_depth\"\n\nThis version formats Weight/Dimensions server-side with `metafield_text` to avoid [object Object].\n{%- endcomment -%}\n\n{%- assign v = product.selected_or_first_available_variant -%}\n{%- assign specs_uid = 'specs-' | append: product.id -%}\n\n<section class=\"product-specs\" aria-hidden=\"true\">\n  <div id=\"{{ specs_uid }}\" class=\"spec-grid\"\n       data-product-id=\"{{ product.id }}\">\n\n    <!-- SKU -->\n    <div class=\"spec-row\" data-spec-key=\"sku\" {% if v.sku == blank %}style=\"display:none\"{% endif %}>\n      <span class=\"spec-label\">SKU</span>\n      <span class=\"spec-value\" data-spec-value=\"sku\">{{ v.sku }}</span>\n    </div>\n\n    <!-- Brand -->\n    <div class=\"spec-row\" data-spec-key=\"brand\" style=\"display:none\">\n      <span class=\"spec-label\">Brand</span>\n      <span class=\"spec-value\" data-spec-value=\"brand\"></span>\n    </div>\n\n    <!-- EAN -->\n    <div class=\"spec-row\" data-spec-key=\"ean\" style=\"display:none\">\n      <span class=\"spec-label\">EAN</span>\n      <span class=\"spec-value\" data-spec-value=\"ean\"></span>\n    </div>\n\n    <!-- Material -->\n    <div class=\"spec-row\" data-spec-key=\"material\" style=\"display:none\">\n      <span class=\"spec-label\">Material</span>\n      <span class=\"spec-value\" data-spec-value=\"material\"></span>\n    </div>\n\n    <!-- Gemstone -->\n    <div class=\"spec-row\" data-spec-key=\"gemstone\" style=\"display:none\">\n      <span class=\"spec-label\">Gemstone</span>\n      <span class=\"spec-value\" data-spec-value=\"gemstone\"></span>\n    </div>\n\n    <!-- Metal Plating -->\n    <div class=\"spec-row\" data-spec-key=\"metal_plating\" style=\"display:none\">\n      <span class=\"spec-label\">Metal Plating</span>\n      <span class=\"spec-value\" data-spec-value=\"metal_plating\"></span>\n    </div>\n\n    <!-- With / Without Chain -->\n    <div class=\"spec-row\" data-spec-key=\"with_without_chain\" style=\"display:none\">\n      <span class=\"spec-label\">With / Without Chain</span>\n      <span class=\"spec-value\" data-spec-value=\"with_without_chain\"></span>\n    </div>\n\n    <!-- Weight -->\n    <div class=\"spec-row\" data-spec-key=\"weight\" style=\"display:none\">\n      <span class=\"spec-label\">Weight</span>\n      <span class=\"spec-value\" data-spec-value=\"weight\"></span>\n    </div>\n\n    <!-- Length -->\n    <div class=\"spec-row\" data-spec-key=\"length\" style=\"display:none\">\n      <span class=\"spec-label\">Length</span>\n      <span class=\"spec-value\" data-spec-value=\"length\"></span>\n    </div>\n\n    <!-- Dimensions (H × W × D) -->\n    <div class=\"spec-row\" data-spec-key=\"dimensions\" style=\"display:none\">\n      <span class=\"spec-label\">Dimensions</span>\n      <span class=\"spec-value\" data-spec-value=\"dimensions\"></span>\n    </div>\n  </div>\n</section>\n\n<style>\n  .product-specs { margin-top: .75rem; }\n  .spec-grid {\n    display: grid; grid-template-columns: 1fr;\n    gap: .35rem .75rem;\n    border: 1px solid #e7e9ec;\n    border-radius: 10px;\n    padding: .75rem .9rem;\n    background: #fff;\n  }\n  .spec-row { display: grid; grid-template-columns: 180px 1fr; column-gap: .75rem; align-items: start; }\n  .spec-label { font-weight: 600; color: #333; }\n  .spec-value { color: #444; word-break: break-word; }\n  @media (min-width: 740px) { .spec-grid { padding: 1rem 1.1rem; } }\n</style>\n\n{%- comment -%}\nEmbed pre-formatted strings for each variant.\nWeight/Dimensions are rendered server-side using metafield_text, so JS only toggles rows.\n{%- endcomment -%}\n<script type=\"application/json\" id=\"{{ specs_uid }}-data\">\n{\n  \"variants\": [\n    {%- for _v in product.variants -%}\n    {%- liquid\n      assign mf_ns = _v.metafields.custom\n\n      # Dimensions: try several possible keys\n      assign d_h = mf_ns.dimension_height\n      if d_h == blank\n        assign d_h = mf_ns[\"dimension - height\"]\n      endif\n      if d_h == blank\n        assign d_h = mf_ns[\"dimension_-_height\"]\n      endif\n\n      assign d_w = mf_ns.dimension_width\n      if d_w == blank\n        assign d_w = mf_ns[\"dimension - width\"]\n      endif\n      if d_w == blank\n        assign d_w = mf_ns[\"dimension_-_width\"]\n      endif\n\n      assign d_d = mf_ns.dimension_depth\n      if d_d == blank\n        assign d_d = mf_ns[\"dimension - depth\"]\n      endif\n      if d_d == blank\n        assign d_d = mf_ns[\"dimension_-_depth\"]\n      endif\n\n      # Pre-format to text, e.g. \"17 mm\"\n      assign d_h_txt = d_h | metafield_text\n      assign d_w_txt = d_w | metafield_text\n      assign d_d_txt = d_d | metafield_text\n\n      # Weight: prefer variant metafield text, fallback to native variant weight_with_unit\n      assign weight_txt = mf_ns.weight | metafield_text\n      if weight_txt == blank\n        assign weight_txt = _v.weight | weight_with_unit\n      endif\n    -%}\n    {\n      \"id\": {{ _v.id }},\n      \"sku_display\": {{ mf_ns.sku | default: _v.sku | json }},\n      \"brand\": {{ mf_ns.brand | metafield_text | json }},\n      \"ean\": {{ mf_ns.ean | metafield_text | json }},\n      \"material\": {{ mf_ns.material | metafield_text | json }},\n      \"gemstone\": {{ mf_ns.gemstone | metafield_text | json }},\n      \"metal_plating\": {{ mf_ns.metal_plating | metafield_text | json }},\n      \"with_without_chain\": {{ mf_ns.with_without_chain | metafield_text | json }},\n      \"length\": {{ mf_ns.length | metafield_text | json }},\n      \"weight\": {{ weight_txt | json }},\n      \"dim_h\": {{ d_h_txt | json }},\n      \"dim_w\": {{ d_w_txt | json }},\n      \"dim_d\": {{ d_d_txt | json }}\n    }{%- unless forloop.last -%},{%- endunless -%}\n    {%- endfor -%}\n  ]\n}\n</script>\n\n<script>\n(function() {\n  var container = document.getElementById('{{ specs_uid }}');\n  if (!container) return;\n\n  function setRow(key, value) {\n    var row = container.querySelector('[data-spec-key=\"'+ key +'\"]');\n    if (!row) return;\n    var el = row.querySelector('[data-spec-value=\"'+ key +'\"]');\n    var has = value && String(value).trim() !== '';\n    row.style.display = has ? '' : 'none';\n    if (has && el) el.textContent = value;\n  }\n\n  function buildDimensions(v) {\n    var parts = [];\n    if (v.dim_h) parts.push(v.dim_h);\n    if (v.dim_w) parts.push(v.dim_w);\n    if (v.dim_d) parts.push(v.dim_d);\n    return parts.join(' × ');\n  }\n\n  function applyVariant(v) {\n    setRow('sku', v.sku_display);\n    setRow('brand', v.brand);\n    setRow('ean', v.ean);\n    setRow('material', v.material);\n    setRow('gemstone', v.gemstone);\n    setRow('metal_plating', v.metal_plating);\n    setRow('with_without_chain', v.with_without_chain);\n    setRow('length', v.length);\n    setRow('weight', v.weight);\n\n    var dims = buildDimensions(v);\n    setRow('dimensions', dims);\n  }\n\n  var dataEl = document.getElementById('{{ specs_uid }}-data');\n  if (!dataEl) return;\n  var data = JSON.parse(dataEl.textContent || '{}');\n\n  function currentVariantId() {\n    var el = document.querySelector('form[action*=\"/cart/add\"] [name=\"id\"]:checked') ||\n             document.querySelector('form[action*=\"/cart/add\"] [name=\"id\"]');\n    return el ? el.value : null;\n  }\n\n  function onVariantChange(id) {\n    var v = data.variants.find(function(x){ return String(x.id) === String(id); });\n    if (v) applyVariant(v);\n  }\n\n  var initialId = currentVariantId();\n  if (initialId) onVariantChange(initialId);\n\n  document.addEventListener('change', function(e){\n    if (e.target && e.target.name === 'id') onVariantChange(e.target.value);\n  });\n  ['variant:change','product:variant-change'].forEach(function(name){\n    document.addEventListener(name, function(e){\n      var id = e?.detail?.variant?.id || e?.detail?.id;\n      if (id) onVariantChange(id);\n    });\n  });\n})();\n</script>"
+          }
+        }
+      },
+      "block_order": [
+        "description",
+        "complementary_products_9pV7KY",
+        "trust_rtH6Db",
+        "liquid_LVVrMy"
+      ],
+      "name": "Description/Specs",
+      "settings": {}
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "subheading": "",
+        "title": "You may also like",
+        "recommendations_count": 10,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "#000000"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product-content",
+    "product-recommendations"
+  ]
+}

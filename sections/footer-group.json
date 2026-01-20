@@ -1,0 +1,130 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/Newsletter_Homepage_Updated.jpg",
+        "subheading": "Subscribe to our newsletter",
+        "content": "<p>Be the first to hear about new launches, style inspiration and exclusive tips – straight to your inbox.</p>",
+        "text_position": "right",
+        "text_alignment": "right",
+        "text_background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "#003049",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text-with-icons": {
+      "type": "text-with-icons",
+      "blocks": {
+        "item-1": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-fast-delivery",
+            "custom_icon_width": 50,
+            "title": "Fast Delivery",
+            "content": "<p>Order by 2pm for next day delivery</p>"
+          }
+        },
+        "item-2": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon_width": 50,
+            "title": "Customer service",
+            "content": "<p>We are available from Monday to Friday 8.30am - 4.30pm to answer your questions.</p>"
+          }
+        },
+        "item-3": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-gift",
+            "custom_icon_width": 50,
+            "title": "Free Engraving",
+            "content": "<p>Personalised jewellery for your customers using our online engraving function</p>"
+          }
+        },
+        "item-4": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-love",
+            "custom_icon_width": 50,
+            "title": "kind to skin",
+            "content": "<p>Our products are certified skin safe by AnchorCert Protect</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item-1",
+        "item-2",
+        "item-3",
+        "item-4"
+      ],
+      "name": "USP Text with icons",
+      "settings": {
+        "background": "#ffffff",
+        "text_color": "#000000"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "title": "Contact Us",
+            "content": "<p>Gecko Distribution Centre<br/>Eastways Witham CM8 3GQ</p><p><a href=\"mailto:sales@geckojewellery.com\" target=\"_blank\" title=\"Send an email to sales@geckojewellery.com\">sales@geckojewellery.com</a></p><p><a href=\"tel:+44 (0)1376 532000\" target=\"_blank\" title=\"Call us on +44 (0)1376 532000\">+44 (0)1376 532000</a></p>"
+          }
+        },
+        "links": {
+          "type": "links",
+          "settings": {
+            "menu": "footer"
+          }
+        },
+        "links_QpKLKm": {
+          "type": "links",
+          "settings": {
+            "menu": "policies"
+          }
+        },
+        "social_media": {
+          "type": "social_media",
+          "settings": {
+            "title": "Follow us",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "text",
+        "links",
+        "links_QpKLKm",
+        "social_media"
+      ],
+      "settings": {
+        "show_payment_icons": true,
+        "enable_follow_on_shop": true,
+        "show_country_selector": true,
+        "show_locale_selector": true
+      }
+    }
+  },
+  "order": [
+    "newsletter",
+    "text-with-icons",
+    "footer"
+  ]
+}

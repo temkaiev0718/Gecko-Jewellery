@@ -1,0 +1,116 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "contact-form": {
+      "type": "contact-form",
+      "blocks": {
+        "text_UxpFbi": {
+          "type": "text",
+          "settings": {
+            "title": "Telephone Number",
+            "use_long_text": false,
+            "is_required": true
+          }
+        },
+        "text_8PLbLh": {
+          "type": "text",
+          "settings": {
+            "title": "Company Name",
+            "use_long_text": false,
+            "is_required": false
+          }
+        },
+        "text_6RXQiy": {
+          "type": "text",
+          "settings": {
+            "title": "Company Website",
+            "use_long_text": false,
+            "is_required": false
+          }
+        },
+        "text_hNqkxe": {
+          "type": "text",
+          "settings": {
+            "title": "Business Type (Online, Gift Shop, Jewellers, Dropship etc.)",
+            "use_long_text": false,
+            "is_required": true
+          }
+        },
+        "text_37fnR7": {
+          "type": "text",
+          "settings": {
+            "title": "Company Registration Number",
+            "use_long_text": false,
+            "is_required": false
+          }
+        },
+        "text_ED4NDh": {
+          "type": "text",
+          "settings": {
+            "title": "VAT Number",
+            "use_long_text": false,
+            "is_required": false
+          }
+        },
+        "text_fpdbVA": {
+          "type": "text",
+          "settings": {
+            "title": "Company Address",
+            "use_long_text": true,
+            "is_required": true
+          }
+        },
+        "text_keCmTt": {
+          "type": "text",
+          "settings": {
+            "title": "How did you hear about us?",
+            "use_long_text": true,
+            "is_required": false
+          }
+        }
+      },
+      "block_order": [
+        "text_UxpFbi",
+        "text_8PLbLh",
+        "text_6RXQiy",
+        "text_hNqkxe",
+        "text_37fnR7",
+        "text_ED4NDh",
+        "text_fpdbVA",
+        "text_keCmTt"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Become_a_Customer_1.jpg",
+        "title": "",
+        "content": "<p>We are so pleased that you are considering becoming a Gecko customer! We have so much to offer and look forward to welcoming you.</p><p>Once you have filled in your details please also let us know which of our brands you are interested in.</p>",
+        "text_1_heading": "Why choose us?",
+        "text_1_text": "<ul><li>Award winning jewellery wholesaler</li><li>We’re an accredited member of the Responsible Jewellery Council</li><li>AnchorCert Protect compliant skin safe jewellery</li><li>300+ new designs each year</li><li>Marketing support for in-store and online</li><li>90% of stock lines available for next working day delivery</li><li>Multi-buy discounts available</li><li>Free engraving service</li><li>Outstanding sales support from our friendly customer service and dedicated sales representative teams</li><li>Drop shipping service available</li><li>Order by 2pm for guaranteed next working day delivery</li></ul>",
+        "text_2_heading": "How to become a customer? ",
+        "text_2_text": "<p>If you are interested in becoming a Gecko customer, please fill in our short introduction form on this page so we can learn a little more about you and your business. A member of our friendly customer service team will contact you shortly after submission. </p><p>Please note that we are a business to business wholesale company and therefore accept trade customers only.</p>",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "contact-form"
+  ]
+}

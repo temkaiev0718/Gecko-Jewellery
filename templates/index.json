@@ -1,0 +1,523 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "image_Cj7WLR": {
+          "type": "image",
+          "name": "DFR",
+          "settings": {
+            "image": "shopify://shop_images/DFR26-Left.jpg",
+            "split_image": "shopify://shop_images/DFR26-Right.jpg",
+            "text_position": "middle_center",
+            "subheading": "DIAMONFIRE",
+            "title": "Lumina",
+            "button_1_text": "Explore the collection",
+            "button_1_link": "shopify://collections/lumina",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "image_ADMkcx": {
+          "type": "image",
+          "name": "EG",
+          "settings": {
+            "image": "shopify://shop_images/EG28-Left.jpg",
+            "split_image": "shopify://shop_images/EG28-Right.jpg",
+            "text_position": "middle_center",
+            "subheading": "ELEMENTS GOLD",
+            "title": "Time Traveller",
+            "button_1_text": "Explore the collection",
+            "button_1_link": "shopify://collections/time-traveller",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "image_cGMrb9": {
+          "type": "image",
+          "name": "LAS",
+          "settings": {
+            "image": "shopify://shop_images/LAS02-Left.jpg",
+            "split_image": "shopify://shop_images/LAS02-Right.jpg",
+            "text_position": "middle_center",
+            "subheading": "LAURA ASHLEY SILVER",
+            "title": "Waters Edge",
+            "button_1_text": "Explore the collection",
+            "button_1_link": "shopify://collections/waters-edge",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "image-2": {
+          "type": "image",
+          "name": "D4D",
+          "settings": {
+            "image": "shopify://shop_images/D29-Left.jpg",
+            "split_image": "shopify://shop_images/D29-Right.jpg",
+            "text_position": "middle_center",
+            "subheading": "D For Diamond",
+            "title": "Bloom",
+            "button_1_text": "Explore the collection",
+            "button_1_link": "shopify://collections/bloom",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "image-1": {
+          "type": "image",
+          "name": "Engraving",
+          "settings": {
+            "image": "shopify://shop_images/Engraving-Left.jpg",
+            "split_image": "shopify://shop_images/Engraving-Right.jpg",
+            "text_position": "middle_center",
+            "subheading": "PERSONALISED JEWELLERY",
+            "title": "Free Engraving Service",
+            "button_1_text": "Explore Engravable",
+            "button_1_link": "shopify://collections/engravable",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "image_Cj7WLR",
+        "image_ADMkcx",
+        "image_cGMrb9",
+        "image-2",
+        "image-1"
+      ],
+      "settings": {
+        "section_height": "small",
+        "transition_type": "sweep",
+        "show_initial_transition": false,
+        "autoplay": true,
+        "cycle_speed": 10,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "logo_list_EL3cxy": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_LazHgx": {
+          "type": "logo",
+          "name": "Beginnings Logo",
+          "settings": {
+            "logo": "shopify://shop_images/BEG_Logo.png",
+            "link": "shopify://collections/beginnings"
+          }
+        },
+        "logo_qPprdm": {
+          "type": "logo",
+          "name": "Elements Gold Logo",
+          "settings": {
+            "logo": "shopify://shop_images/EG_Logo.png",
+            "link": "shopify://collections/elements-gold"
+          }
+        },
+        "logo_6Re3hY": {
+          "type": "logo",
+          "name": "D4D Logo",
+          "settings": {
+            "logo": "shopify://shop_images/D4D_Logo.png",
+            "link": "shopify://collections/d-for-diamond"
+          }
+        },
+        "logo_x8dqpW": {
+          "type": "logo",
+          "name": "Laura Ashley Logo",
+          "settings": {
+            "logo": "shopify://shop_images/LA_Logo.png",
+            "link": "shopify://collections/laura-ashley-silver"
+          }
+        },
+        "logo_qmyaiV": {
+          "type": "logo",
+          "name": "Diamonfire Logo",
+          "settings": {
+            "logo": "shopify://shop_images/DFR_Logo.png",
+            "link": "shopify://collections/diamonfire"
+          }
+        },
+        "logo_ibW64q": {
+          "type": "logo",
+          "name": "Fred Bennett Logo",
+          "settings": {
+            "logo": "shopify://shop_images/FB_Logo.png",
+            "link": "shopify://collections/fred-bennett"
+          }
+        }
+      },
+      "block_order": [
+        "logo_LazHgx",
+        "logo_qPprdm",
+        "logo_6Re3hY",
+        "logo_x8dqpW",
+        "logo_qmyaiV",
+        "logo_ibW64q"
+      ],
+      "name": "Logo list",
+      "settings": {
+        "reveal_on_scroll": true,
+        "subheading": "",
+        "title": "Our Brands",
+        "button_text": "Learn More About Our Brands",
+        "button_link": "shopify://pages/about-our-brands",
+        "stack_logos": false,
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "#336683",
+        "button_text_color": "#ffffff",
+        "logo_background": "rgba(0,0,0,0)"
+      }
+    },
+    "featured-collections": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection-1": {
+          "type": "collection",
+          "name": "BEG Best Sellers",
+          "settings": {
+            "collection": "beginnings-best-sellers",
+            "label": "Beginnings",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "collection_awACtp": {
+          "type": "collection",
+          "name": "EG Best Sellers",
+          "settings": {
+            "collection": "elements-gold-best-sellers",
+            "label": "Elements Gold",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "collection-2": {
+          "type": "collection",
+          "name": "LA Best Sellers",
+          "settings": {
+            "collection": "laura-ashley-silver-best-sellers",
+            "label": "Laura Ashley Silver",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "collection_f7qapi": {
+          "type": "collection",
+          "name": "DFR Best Sellers",
+          "settings": {
+            "collection": "diamonfire-best-sellers",
+            "label": "Diamonfire",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "collection_8HEXBF": {
+          "type": "collection",
+          "name": "D For Diamond Best Sellers",
+          "settings": {
+            "collection": "fred-bennett-best-sellers",
+            "label": "Fred Bennett",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection-1",
+        "collection_awACtp",
+        "collection-2",
+        "collection_f7qapi",
+        "collection_8HEXBF"
+      ],
+      "name": "Best Sellers",
+      "settings": {
+        "subheading": "",
+        "title": "Shop Best Sellers",
+        "content": "",
+        "products_count": 20,
+        "mobile_products_per_row": "2",
+        "products_per_row": 5,
+        "stack_products": false,
+        "show_cta": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "collection-list": {
+      "type": "collection-list",
+      "blocks": {
+        "collection-3": {
+          "type": "collection",
+          "settings": {
+            "collection": "lumina",
+            "image": "shopify://shop_images/Lumina_Latest_Collections.jpg",
+            "subheading": "",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "collection_iD8HnG": {
+          "type": "collection",
+          "settings": {
+            "collection": "tales-of-autumn",
+            "image": "shopify://shop_images/Tales_of_Autumn_Latest_Collections.jpg",
+            "subheading": "",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "collection-5": {
+          "type": "collection",
+          "settings": {
+            "collection": "autumn-specials",
+            "image": "shopify://shop_images/Autumn_Specials_Latest_Collections.jpg",
+            "subheading": "",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "waters-edge",
+            "image": "shopify://shop_images/LAS02_Waters_Edge_c99fe1f1-3471-40b2-a7af-b160f5330bdc.jpg",
+            "subheading": "",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "collection-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "time-traveller",
+            "image": "shopify://shop_images/EG.jpg",
+            "subheading": "",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "collection-4": {
+          "type": "collection",
+          "settings": {
+            "collection": "bloom",
+            "image": "shopify://shop_images/D4D.jpg",
+            "subheading": "",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "collection-6": {
+          "type": "collection",
+          "settings": {
+            "collection": "wild",
+            "image": "shopify://shop_images/FB.jpg",
+            "subheading": "",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "collection-3",
+        "collection_iD8HnG",
+        "collection-5",
+        "collection-1",
+        "collection-2",
+        "collection-4",
+        "collection-6"
+      ],
+      "name": "Latest Collections",
+      "settings": {
+        "reveal_on_scroll": false,
+        "layout": "carousel",
+        "subheading": "Shop New In",
+        "title": "Latest Collections",
+        "background": "#003049",
+        "text_color": "#ffffff"
+      }
+    },
+    "shop-the-look": {
+      "type": "shop-the-look",
+      "name": "Shop the look",
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "logo_list_hXcFMw": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_4PjyRK": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/PJ_Logo.png",
+            "link": ""
+          }
+        },
+        "logo_TinQWz": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/The_Jeweller_Logo.png",
+            "link": ""
+          }
+        },
+        "logo_QVYqrm": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/RJ_Logo.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_4PjyRK",
+        "logo_TinQWz",
+        "logo_QVYqrm"
+      ],
+      "name": "Logo list",
+      "settings": {
+        "reveal_on_scroll": true,
+        "subheading": "",
+        "title": "As Seen In",
+        "button_text": "",
+        "button_link": "",
+        "stack_logos": true,
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)",
+        "logo_background": "rgba(0,0,0,0)"
+      }
+    },
+    "testimonials_YRCjEm": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_mhh7CU": {
+          "type": "testimonial",
+          "settings": {
+            "content": "We have been working with Gecko for over 7 years and have found them to be consistently excellent. New product releases always anticipate and meet emerging market trends, are high-quality with long-lasting, durable finishes and are supported y industry leading marketing materials and business development support. For consistency and truly comprehensive service, Gecko are simply unbeatable.",
+            "author": "Mark C"
+          }
+        },
+        "testimonial_CeNcBx": {
+          "type": "testimonial",
+          "settings": {
+            "content": "Great company, varied collections that suit all my customers tastes, helpful and knowledgeable staff. After sales service spot on with free engraving, advertising images and post to customer service. My primary supplier now.",
+            "author": "David H"
+          }
+        },
+        "testimonial_VT4bHB": {
+          "type": "testimonial",
+          "settings": {
+            "content": "Writing this review I cannot even find the words for how compassionate and caring they have been with my requests and the outcome of the jewellery engraving was incredible!! I would definitely recommend them! Can't thank them enough from the bottom of my heart.",
+            "author": "Cheryl C"
+          }
+        },
+        "testimonial_9gXUEc": {
+          "type": "testimonial",
+          "settings": {
+            "content": "Excellent service and such high quality jewellery. Always extremely helpful and easy to order from. Delivery is always fast and they go above and beyond when it comes to customer service. Highly recommended!",
+            "author": "Tim L"
+          }
+        },
+        "testimonial_9GCYFM": {
+          "type": "testimonial",
+          "settings": {
+            "content": "Quite possibly the best suppliers in the jewellery business.",
+            "author": "Russell H"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_mhh7CU",
+        "testimonial_CeNcBx",
+        "testimonial_VT4bHB",
+        "testimonial_9gXUEc",
+        "testimonial_9GCYFM"
+      ],
+      "name": "Testimonials",
+      "settings": {
+        "reveal_on_scroll": true,
+        "subheading": "",
+        "title": "Customer Reviews",
+        "background": "#ffffff",
+        "text_color": "#000000"
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "logo_list_EL3cxy",
+    "featured-collections",
+    "collection-list",
+    "shop-the-look",
+    "logo_list_hXcFMw",
+    "testimonials_YRCjEm"
+  ]
+}

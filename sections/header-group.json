@@ -1,0 +1,343 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "message-1": {
+          "type": "message",
+          "settings": {
+            "text": "Direct Despatch Service - we can drop ship straight to your customers",
+            "learn_more_text": "Discover more",
+            "title": "Direct Despatch Service",
+            "content": "<p>Our direct despatch service has been successfully operating since 2012, making it easier than ever for you to ship orders directly to your customers.</p><p>This means no more trips to the post office for you and the ability to offer your customers a next day delivery service!</p>",
+            "button_text": "Discover More",
+            "button_link": "shopify://pages/direct-despatch-information"
+          }
+        },
+        "message_yGX4pH": {
+          "type": "message",
+          "settings": {
+            "text": "Free Engraving - personalised jewellery for your customers",
+            "learn_more_text": "Discover more",
+            "title": "Personalise your jewellery with us for FREE!",
+            "content": "<p>Choose to personalise our engravable jewellery, engraved with either our laser or diamond tip engraving machines, to create jewellery pieces extra special and unique to your customers.</p>",
+            "button_text": "Discover More",
+            "button_link": "shopify://pages/engraving-information"
+          }
+        },
+        "message_MrYCCq": {
+          "type": "message",
+          "settings": {
+            "text": "Fast Delivery - Order by 2pm for next day delivery",
+            "learn_more_text": "Discover more",
+            "title": "Fast Delivery",
+            "content": "",
+            "button_text": "Discover more",
+            "button_link": "shopify://pages/payment-delivery-and-returns"
+          }
+        },
+        "message_EGQVeq": {
+          "type": "message",
+          "settings": {
+            "text": "Kind To Skin - Certified skin safe by AnchorCert Protect",
+            "learn_more_text": "Discover more",
+            "title": "AnchorCert Protect",
+            "content": "<p>We are proud to say that all our jewellery is approved by AnchorCert Protect meaning that our products are protected against all known metal allergens making them safe for your skin, even if you already have skin or metal allergies. </p>",
+            "button_text": "Discover more",
+            "button_link": "shopify://pages/anchorcert-protect"
+          }
+        },
+        "message_MAd4B3": {
+          "type": "message",
+          "settings": {
+            "text": "Ethically Sourced - Certified members of the RJC",
+            "learn_more_text": "Discover more",
+            "title": "Ethical and Sustainable Practices",
+            "content": "<p>Here at Gecko Jewellery, making sure that our jewellery is ethically and sustainably sourced and produced has always been important to us. Here's more information on how we are continuing to work on practices across the business. </p>",
+            "button_text": "Discover more",
+            "button_link": "shopify://pages/ethics-sustainability"
+          }
+        }
+      },
+      "block_order": [
+        "message-1",
+        "message_yGX4pH",
+        "message_MrYCCq",
+        "message_EGQVeq",
+        "message_MAd4B3"
+      ],
+      "settings": {
+        "announcement_bar_position": "non_sticky",
+        "announcement_text_size": "small",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "#003049",
+        "text_color": "#ffffff",
+        "button_background": "#336683",
+        "button_text_color": "#ffffff"
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "mega_menu_aTNmkY": {
+          "type": "mega_menu",
+          "name": "BEG - Mega Menu",
+          "settings": {
+            "menu_item": "Beginnings",
+            "images_position": "left",
+            "image_1": "shopify://shop_images/BEG_Menu.jpg",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": "",
+            "image_3_heading": "",
+            "image_3_text": "",
+            "image_3_link": "",
+            "image_4_heading": "",
+            "image_4_text": "",
+            "image_4_link": "",
+            "image_5_heading": "",
+            "image_5_text": "",
+            "image_5_link": "",
+            "image_6_heading": "",
+            "image_6_text": "",
+            "image_6_link": ""
+          }
+        },
+        "mega_menu_EBW4qx": {
+          "type": "mega_menu",
+          "name": "EG - Mega Menu",
+          "settings": {
+            "menu_item": "Elements Gold",
+            "images_position": "left",
+            "image_1": "shopify://shop_images/EG_Menu.jpg",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": "",
+            "image_3_heading": "",
+            "image_3_text": "",
+            "image_3_link": "",
+            "image_4_heading": "",
+            "image_4_text": "",
+            "image_4_link": "",
+            "image_5_heading": "",
+            "image_5_text": "",
+            "image_5_link": "",
+            "image_6_heading": "",
+            "image_6_text": "",
+            "image_6_link": ""
+          }
+        },
+        "mega_menu_wyaHRe": {
+          "type": "mega_menu",
+          "name": "D4D - Mega Menu",
+          "settings": {
+            "menu_item": "D For Diamond",
+            "images_position": "left",
+            "image_1": "shopify://shop_images/D4D_Menu.jpg",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": "",
+            "image_3_heading": "",
+            "image_3_text": "",
+            "image_3_link": "",
+            "image_4_heading": "",
+            "image_4_text": "",
+            "image_4_link": "",
+            "image_5_heading": "",
+            "image_5_text": "",
+            "image_5_link": "",
+            "image_6_heading": "",
+            "image_6_text": "",
+            "image_6_link": ""
+          }
+        },
+        "mega_menu_zdaF8q": {
+          "type": "mega_menu",
+          "name": "LAS - Mega Menu",
+          "settings": {
+            "menu_item": "Laura Ashley Silver",
+            "images_position": "left",
+            "image_1": "shopify://shop_images/LAS_Menu.jpg",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": "",
+            "image_3_heading": "",
+            "image_3_text": "",
+            "image_3_link": "",
+            "image_4_heading": "",
+            "image_4_text": "",
+            "image_4_link": "",
+            "image_5_heading": "",
+            "image_5_text": "",
+            "image_5_link": "",
+            "image_6_heading": "",
+            "image_6_text": "",
+            "image_6_link": ""
+          }
+        },
+        "mega_menu_kRDDQx": {
+          "type": "mega_menu",
+          "name": "LAF - Mega Menu",
+          "settings": {
+            "menu_item": "Laura Ashley Fashion",
+            "images_position": "left",
+            "image_1": "shopify://shop_images/LAF_Menu.jpg",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": "",
+            "image_3_heading": "",
+            "image_3_text": "",
+            "image_3_link": "",
+            "image_4_heading": "",
+            "image_4_text": "",
+            "image_4_link": "",
+            "image_5_heading": "",
+            "image_5_text": "",
+            "image_5_link": "",
+            "image_6_heading": "",
+            "image_6_text": "",
+            "image_6_link": ""
+          }
+        },
+        "mega_menu_dRtd96": {
+          "type": "mega_menu",
+          "name": "DFR - Mega Menu",
+          "settings": {
+            "menu_item": "Diamonfire",
+            "images_position": "left",
+            "image_1": "shopify://shop_images/DFR_Menu.jpg",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": "",
+            "image_3_heading": "",
+            "image_3_text": "",
+            "image_3_link": "",
+            "image_4_heading": "",
+            "image_4_text": "",
+            "image_4_link": "",
+            "image_5_heading": "",
+            "image_5_text": "",
+            "image_5_link": "",
+            "image_6_heading": "",
+            "image_6_text": "",
+            "image_6_link": ""
+          }
+        },
+        "mega_menu_QfRyrL": {
+          "type": "mega_menu",
+          "name": "FB - Mega Menu",
+          "settings": {
+            "menu_item": "Fred Bennett",
+            "images_position": "left",
+            "image_1": "shopify://shop_images/FB_Menu.jpg",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": "",
+            "image_3_heading": "",
+            "image_3_text": "",
+            "image_3_link": "",
+            "image_4_heading": "",
+            "image_4_text": "",
+            "image_4_link": "",
+            "image_5_heading": "",
+            "image_5_text": "",
+            "image_5_link": "",
+            "image_6_heading": "",
+            "image_6_text": "",
+            "image_6_link": ""
+          }
+        },
+        "mega_menu_zdGbFd": {
+          "type": "mega_menu",
+          "name": "Shop All- Mega Menu",
+          "settings": {
+            "menu_item": "Shop All",
+            "images_position": "left",
+            "image_1": "shopify://shop_images/Shop_All_Menu.jpg",
+            "image_1_heading": "",
+            "image_1_text": "",
+            "image_1_link": "",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": "",
+            "image_3_heading": "",
+            "image_3_text": "",
+            "image_3_link": "",
+            "image_4_heading": "",
+            "image_4_text": "",
+            "image_4_link": "",
+            "image_5_heading": "",
+            "image_5_text": "",
+            "image_5_link": "",
+            "image_6_heading": "",
+            "image_6_text": "",
+            "image_6_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "mega_menu_aTNmkY",
+        "mega_menu_EBW4qx",
+        "mega_menu_wyaHRe",
+        "mega_menu_zdaF8q",
+        "mega_menu_kRDDQx",
+        "mega_menu_dRtd96",
+        "mega_menu_QfRyrL",
+        "mega_menu_zdGbFd"
+      ],
+      "settings": {
+        "enable_sticky_header": true,
+        "logo": "shopify://shop_images/Gecko_Jewellery_Wholesale.png",
+        "logo_max_width": 140,
+        "mobile_logo_max_width": 100,
+        "navigation_menu": "gecko-menu",
+        "sidebar_navigation_menu": "gecko-menu",
+        "header_layout": "logo_center_search_open",
+        "show_icons": false,
+        "reduce_desktop_padding": false,
+        "show_locale_selector": true,
+        "show_country_selector": true,
+        "enable_transparent_header": false,
+        "transparent_header_text_color": "#ffffff",
+        "search_menu": ""
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header"
+  ]
+}

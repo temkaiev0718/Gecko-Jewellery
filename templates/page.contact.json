@@ -1,0 +1,182 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "show_title": false,
+        "page_width": "medium"
+      }
+    },
+    "custom_html_bGNnnG": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "subheading": "",
+        "title": "Welcome to Gecko Jewellery Wholesale!",
+        "html": "",
+        "background_type": "full_width",
+        "add_vertical_spacing": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "custom_html_hNMr6b": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "html": "<section style=\"max-width: 1200px; margin: 0 auto; padding: 40px 20px; font-family: Poppins\">\n  <div style=\"display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;\">\n\n    <!-- LEFT COLUMN (Text content with border) -->\n    <div style=\"flex: 1 1 55%; min-width: 300px; text-align: center; border: 1px solid #ccc; padding: 30px 20px; border-radius: 8px; box-sizing: border-box;\">\n\n      <!-- How to Become a Customer -->\n      <h3 style=\"font-size: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 20px;\">\n        How to Become a Customer?\n      </h3>\n      <p style=\"line-height: 1.8; margin-top: 0;\">\n        If you are interested in becoming a Gecko customer, please fill in our short introduction form on this page so we can learn a little more about your business. A member of our friendly customer service team will contact you shortly after submission.\n      </p>\n      <p style=\"line-height: 1.8; margin-bottom: 40px;\">\n        Please note that we are a business to business wholesale company and therefore accept trade customers only.\n      </p>\n\n      <!-- Why Choose Us -->\n      <h3 style=\"font-size: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 20px;\">\n        Why Choose Us?\n      </h3>\n      <ul style=\"list-style-type: square; display: inline-block; text-align: left; padding-left: 20px; line-height: 1.8; margin-bottom: 0;\">\n        <li>Award winning jewellery wholesaler</li>\n        <li>We’re an accredited member of the Responsible Jewellery Council</li>\n        <li>AnchorCert Protect compliant skin safe jewellery</li>\n        <li>300+ new designs each year</li>\n        <li>Marketing support for in-store and online</li>\n        <li>90% of stock lines available for next working day delivery</li>\n        <li>Multi-buy discounts available</li>\n        <li>Free engraving service</li>\n        <li>Outstanding sales support from our friendly customer service and dedicated sales representative teams</li>\n        <li>Drop shipping service available</li>\n        <li>Order by 2pm for guaranteed next working day delivery</li>\n      </ul>\n    </div>\n\n    <!-- RIGHT COLUMN (Form placeholder) -->\n    <div style=\"flex: 1 1 40%; min-width: 300px;\">\n      <div class=\"zf-templateWrapper\">\n        <div class=\"zf-tempHeadContBdr\"></div>\n        <div class=\"zf-tempFrmWrapper\">\n          <iframe aria-label=\"Become a Customer\" frameborder=\"0\" style=\"height:500px;width:99%;border:none;\" src=\"https://forms.zohopublic.eu/geckojewellery1/form/SignUp1/formperma/tpbbrNaMz05i0iCJVD8gneXlqA4IBphmX4uvitcT00c\"></iframe>\n        </div>\n      </div>\n    </div>\n\n  </div>\n</section>",
+        "background_type": "full_width",
+        "add_vertical_spacing": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "contact-form": {
+      "type": "contact-form",
+      "blocks": {
+        "text_UxpFbi": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "Telephone Number",
+            "use_long_text": false,
+            "is_required": true
+          }
+        },
+        "text_8PLbLh": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "Company Name",
+            "use_long_text": false,
+            "is_required": false
+          }
+        },
+        "text_6RXQiy": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "Company Website",
+            "use_long_text": false,
+            "is_required": false
+          }
+        },
+        "text_hNqkxe": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "Business Type (Online, Gift Shop, Jewellers, Dropship etc.)",
+            "use_long_text": false,
+            "is_required": true
+          }
+        },
+        "text_37fnR7": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "Company Registration Number",
+            "use_long_text": false,
+            "is_required": false
+          }
+        },
+        "text_ED4NDh": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "VAT Number",
+            "use_long_text": false,
+            "is_required": false
+          }
+        },
+        "text_fpdbVA": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "Company Address",
+            "use_long_text": true,
+            "is_required": true
+          }
+        },
+        "text_keCmTt": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "How did you hear about us?",
+            "use_long_text": true,
+            "is_required": false
+          }
+        }
+      },
+      "block_order": [
+        "text_UxpFbi",
+        "text_8PLbLh",
+        "text_6RXQiy",
+        "text_hNqkxe",
+        "text_37fnR7",
+        "text_ED4NDh",
+        "text_fpdbVA",
+        "text_keCmTt"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/Become_a_Customer_1.jpg",
+        "title": "",
+        "content": "<p>We are so pleased that you are considering becoming a Gecko customer! We have so much to offer and look forward to welcoming you.</p><p>Once you have filled in your details please also let us know which of our brands you are interested in.</p>",
+        "text_1_heading": "Why choose us?",
+        "text_1_text": "<ul><li>Award winning jewellery wholesaler</li><li>We’re an accredited member of the Responsible Jewellery Council</li><li>AnchorCert Protect compliant skin safe jewellery</li><li>300+ new designs each year</li><li>Marketing support for in-store and online</li><li>90% of stock lines available for next working day delivery</li><li>Multi-buy discounts available</li><li>Free engraving service</li><li>Outstanding sales support from our friendly customer service and dedicated sales representative teams</li><li>Drop shipping service available</li><li>Order by 2pm for guaranteed next working day delivery</li></ul>",
+        "text_2_heading": "How to become a customer? ",
+        "text_2_text": "<p>If you are interested in becoming a Gecko customer, please fill in our short introduction form on this page so we can learn a little more about you and your business. A member of our friendly customer service team will contact you shortly after submission. </p><p>Please note that we are a business to business wholesale company and therefore accept trade customers only.</p>",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "custom_liquid_mymqdw": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "Custom Liquid",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "liquid": "<div id=\"zf_div_tpbbrNaMz05i0iCJVD8gneXlqA4IBphmX4uvitcT00c\">\n</div>\n<script type=\"text/javascript\">\n(function() {\n\ttry{\n\t\tvar f = document.createElement(\"iframe\");\n\t\t\n\t\t\tvar ifrmSrc = 'https://forms.zohopublic.eu/geckojewellery1/form/SignUp1/formperma/tpbbrNaMz05i0iCJVD8gneXlqA4IBphmX4uvitcT00c?zf_rszfm=1';\n\t\t\n\t\t\n        try{\n\t\t\tif ( typeof ZFAdvLead != \"undefined\" && typeof zfutm_zfAdvLead != \"undefined\" ) {\n\t\t\t\tfor( var prmIdx = 0 ; prmIdx < ZFAdvLead.utmPNameArr.length ; prmIdx ++ ) {\n\t\t\t\t    var utmPm = ZFAdvLead.utmPNameArr[ prmIdx ];\n\t\t\t\t    utmPm = ( ZFAdvLead.isSameDomian && ( ZFAdvLead.utmcustPNameArr.indexOf(utmPm) == -1 ) ) ? \"zf_\" + utmPm : utmPm;\n\t\t\t\t    var utmVal = zfutm_zfAdvLead.zfautm_gC_enc( ZFAdvLead.utmPNameArr[ prmIdx ] );\n\t\t\t\t    if ( typeof utmVal !== \"undefined\" ) {\n\t\t\t\t      if ( utmVal != \"\" ) {\n\t\t\t\t        if(ifrmSrc.indexOf('?') > 0){\n\t\t\t\t             ifrmSrc = ifrmSrc+'&'+utmPm+'='+utmVal;\n\t\t\t\t        }else{\n\t\t\t\t            ifrmSrc = ifrmSrc+'?'+utmPm+'='+utmVal;\n\t\t\t\t        }\n\t\t\t\t      }\n\t\t\t\t    }\n\t\t\t\t}\n\t\t\t}\n\t\t\tif ( typeof ZFLead !== \"undefined\" && typeof zfutm_zfLead !== \"undefined\" ) {\n\t\t\t\tfor( var prmIdx = 0 ; prmIdx < ZFLead.utmPNameArr.length ; prmIdx ++ ) {\n\t\t        \tvar utmPm = ZFLead.utmPNameArr[ prmIdx ];\n\t\t        \tvar utmVal = zfutm_zfLead.zfutm_gC_enc( ZFLead.utmPNameArr[ prmIdx ] );\n\t\t\t        if ( typeof utmVal !== \"undefined\" ) {\n\t\t\t          if ( utmVal != \"\" ){\n\t\t\t            if(ifrmSrc.indexOf('?') > 0){\n\t\t\t              ifrmSrc = ifrmSrc+'&'+utmPm+'='+utmVal;//No I18N\n\t\t\t            }else{\n\t\t\t              ifrmSrc = ifrmSrc+'?'+utmPm+'='+utmVal;//No I18N\n\t\t\t            }\n\t\t\t          }\n\t\t\t        }\n\t\t      \t}\n\t\t\t}\n\t\t}catch(e){}\n\t\t\n\t\tf.src = ifrmSrc;\n\t\tf.style.border=\"none\";\n\t\tf.style.height=\"2648px\";\n\t\tf.style.width=\"90%\";\n\t\tf.style.transition=\"all 0.5s ease\";\n\t\tf.setAttribute(\"aria-label\", 'Become a Customer');\n\t\t\n\t\tvar d = document.getElementById(\"zf_div_tpbbrNaMz05i0iCJVD8gneXlqA4IBphmX4uvitcT00c\");\n\t\td.appendChild(f);\n\t\twindow.addEventListener('message', function (){\n\t\t\tvar evntData = event.data;\n\t\t\tif( evntData && evntData.constructor == String ){\n\t\t\t\tvar zf_ifrm_data = evntData.split(\"|\");\n\t\t\t\tif ( zf_ifrm_data.length == 2 || zf_ifrm_data.length == 3 ) {\n\t\t\t\t\tvar zf_perma = zf_ifrm_data[0];\n\t\t\t\t\tvar zf_ifrm_ht_nw = ( parseInt(zf_ifrm_data[1], 10) + 15 ) + \"px\";\n\t\t\t\t\tvar iframe = document.getElementById(\"zf_div_tpbbrNaMz05i0iCJVD8gneXlqA4IBphmX4uvitcT00c\").getElementsByTagName(\"iframe\")[0];\n\t\t\t\t\tif ( (iframe.src).indexOf('formperma') > 0 && (iframe.src).indexOf(zf_perma) > 0 ) {\n\t\t\t\t\t\tvar prevIframeHeight = iframe.style.height;\n\t\t\t\t\t\tvar zf_tout = false;\n\t\t\t\t\t\tif( zf_ifrm_data.length == 3 ) {\n\t\t\t\t\t\t    iframe.scrollIntoView();\n\t\t\t\t\t\t    zf_tout = true;\n\t\t\t\t\t\t}\n\n\t\t\t\t\t\tif ( prevIframeHeight != zf_ifrm_ht_nw ) {\n\t\t\t\t\t\t\tif( zf_tout ) {\n\t\t\t\t\t\t\t    setTimeout(function(){\n\t\t\t\t\t\t\t        iframe.style.height = zf_ifrm_ht_nw;\n\t\t\t\t\t\t\t    },500);\n\t\t\t\t\t\t\t} else {\n\t\t\t\t\t\t\t    iframe.style.height = zf_ifrm_ht_nw;\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}, false);\n    }catch(e){}\n})();\n</script>",
+        "background_type": "full_width",
+        "add_vertical_spacing": true,
+        "background": "#003049",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "custom_html_Hnh4kp": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "html": "<div style=\"text-align: center; margin-top: 0px;\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0934/7632/3671/files/Become_a_Customer_1.jpg?v=1759848563\" alt=\"Jewellery Lifestyle Banner\" style=\"max-width: 1200px; width: 100%; height: auto; display: inline-block; border-radius: 8px;\">\n  </div>",
+        "background_type": "boxed",
+        "add_vertical_spacing": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_html_bGNnnG",
+    "custom_html_hNMr6b",
+    "contact-form",
+    "custom_liquid_mymqdw",
+    "custom_html_Hnh4kp"
+  ]
+}
